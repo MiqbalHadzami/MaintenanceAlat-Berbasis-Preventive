@@ -1,0 +1,16 @@
+# Project Context
+This is a portfolio website built with HTML, and CSS.
+Focus on clean, modern design with excellent mobile responsiveness.
+
+# Coding Standards
+- Use semantic HTML elements
+- Prefer Tailwind utility classes over custom CSS
+- Write concise, readable code
+- Include helpful comments for complex sections
+- Use existing component for similar card
+
+# Response Style
+- Keep explanations brief and actionable
+- Suggest improvements when relevant
+- Always consider mobile-first design
+- Prioritize accessibility best practices
